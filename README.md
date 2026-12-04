@@ -9,6 +9,8 @@ released through v1.8.3.
 [![Latest release](https://img.shields.io/github/v/release/SleepyE5/Fablerift-releases?style=flat-square&label=Fablerift)](https://github.com/SleepyE5/Fablerift-releases/releases/latest)
 [![Licence](https://img.shields.io/badge/licence-all%20rights%20reserved-blue?style=flat-square)](https://fablerift.net/LICENSE)
 
+<a href="https://play.fablerift.net/"><img src="https://sleepye5.github.io/assets/02-exploration.png" alt="Fablerift in the browser client, exploring Pinewood Vale" width="700"></a>
+
 ## What I'm building
 
 **Fablerift** — text-based multiplayer RPG server and client in C# on .NET 9. Free to play, self-host and mod; all rights reserved.
