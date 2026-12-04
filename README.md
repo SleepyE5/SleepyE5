@@ -42,7 +42,7 @@ is public and is what the launcher reads.
   changes, oversized files and lazy commit messages.
 - [**slidelimit**](https://github.com/SleepyE5/slidelimit) — sliding-window and token-bucket rate limiting
   for .NET.
-- [**photo_randomizor_and_powerpoint_maker**](https://github.com/SleepyE5/photo_randomizor_and_powerpoint_maker) —
+- [**photo-randomizer**](https://github.com/SleepyE5/photo-randomizer) —
   C# tool that randomises photos into a PowerPoint deck.
 
 More detail on all of these at [sleepye5.github.io](https://sleepye5.github.io/).
