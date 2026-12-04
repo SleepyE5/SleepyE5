@@ -2,7 +2,7 @@
 
 Game Design and Production student at Griffith Film School, Brisbane. Outside of uni I build and ship
 software myself — currently **Fablerift**, a modern MUD you can start playing in about a minute, plus the
-launcher, installers, update system and hosting kit around it. Solo author, 679 commits and counting,
+launcher, installers, update system and hosting kit around it. Solo author, 695 commits and counting,
 released through v1.8.3.
 
 [![Play in your browser](https://img.shields.io/badge/Play%20now-fablerift-2ea44f?style=flat-square)](https://play.fablerift.net/)
