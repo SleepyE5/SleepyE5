@@ -2,7 +2,7 @@
 
 I'm a Game Design and Production student at Griffith Film School in Brisbane. Outside uni I build
 software, mostly **Fablerift**, a MUD you can start playing in about a minute, along with its launcher,
-installers, update system and hosting kit. I write all of it myself: 695 commits, currently at v1.8.3.
+installers, update system and hosting kit. I write all of it myself.
 
 [![Play in your browser](https://img.shields.io/badge/Play%20now-fablerift-2ea44f?style=flat-square)](https://play.fablerift.net/)
 [![Latest release](https://img.shields.io/github/v/release/SleepyE5/Fablerift-releases?style=flat-square&label=Fablerift)](https://github.com/SleepyE5/Fablerift-releases/releases/latest)
